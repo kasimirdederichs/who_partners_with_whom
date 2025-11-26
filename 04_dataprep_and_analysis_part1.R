@@ -1999,6 +1999,7 @@ write_parquet(au_s3_fin_allgroups, "02_Data/02_Edit/au_s3_fin_allgroups.parquet"
 rm(list = c("au_s3_fin", "au_s3_fin_allgroups"))
 
 # function that generates the fake unions ####
+#adapted from the fakeunion package by Aaron Gullickson (https://github.com/AaronGullickson/fakeunion)
 generateCouples_generalnew <- function(n, actual, men, women, geo, id="id", weight=NULL, keep=NULL, verbose=TRUE) {
   if(!require(wrswoR)) {
     stop("package wrswoR must be installed.")
